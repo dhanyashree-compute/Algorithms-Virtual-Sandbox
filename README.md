@@ -1,4 +1,4 @@
-# 🎓 Virtual Algorithm Sandbox
+# Algorithms virtual Sandbox
 
 An interactive graph algorithm visualizer built with **React**, **TypeScript**, and **React Flow**. Designed to bridge the gap between theoretical pseudocode and visual execution, this sandbox lets users construct custom networks, step forward and backward through execution states, and inspect underlying data structures in real time.
 
